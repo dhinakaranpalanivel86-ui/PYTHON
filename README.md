@@ -6,6 +6,7 @@
 | ------- | ------- |
 | [0020-valid-parentheses](https://github.com/dhinakaranpalanivel86-ui/PYTHON/tree/main/0020-valid-parentheses/) | Easy |
 | [0058-length-of-last-word](https://github.com/dhinakaranpalanivel86-ui/PYTHON/tree/main/0058-length-of-last-word/) | Easy |
+| [0290-word-pattern](https://github.com/dhinakaranpalanivel86-ui/PYTHON/tree/main/0290-word-pattern/) | Easy |
 | [0344-reverse-string](https://github.com/dhinakaranpalanivel86-ui/PYTHON/tree/main/0344-reverse-string/) | Easy |
 ## Stack
 | Problem Name | Difficulty |
@@ -22,6 +23,7 @@
 ## Hash Table
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0290-word-pattern](https://github.com/dhinakaranpalanivel86-ui/PYTHON/tree/main/0290-word-pattern/) | Easy |
 | [2295-replace-elements-in-an-array](https://github.com/dhinakaranpalanivel86-ui/PYTHON/tree/main/2295-replace-elements-in-an-array/) | Medium |
 ## Simulation
 | Problem Name | Difficulty |
