@@ -33,4 +33,8 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0344-reverse-string](https://github.com/dhinakaranpalanivel86-ui/PYTHON/tree/main/0344-reverse-string/) | Easy |
+## Math
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0009-palindrome-number](https://github.com/dhinakaranpalanivel86-ui/PYTHON/tree/main/0009-palindrome-number/) | Easy |
 <!---LeetCode Topics End-->
