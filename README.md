@@ -5,6 +5,7 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0020-valid-parentheses](https://github.com/dhinakaranpalanivel86-ui/PYTHON/tree/main/0020-valid-parentheses/) | Easy |
+| [0038-count-and-say](https://github.com/dhinakaranpalanivel86-ui/PYTHON/tree/main/0038-count-and-say/) | Medium |
 | [0058-length-of-last-word](https://github.com/dhinakaranpalanivel86-ui/PYTHON/tree/main/0058-length-of-last-word/) | Easy |
 | [0290-word-pattern](https://github.com/dhinakaranpalanivel86-ui/PYTHON/tree/main/0290-word-pattern/) | Easy |
 | [0344-reverse-string](https://github.com/dhinakaranpalanivel86-ui/PYTHON/tree/main/0344-reverse-string/) | Easy |
