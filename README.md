@@ -19,6 +19,7 @@
 ## Array
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0283-move-zeroes](https://github.com/dhinakaranpalanivel86-ui/PYTHON/tree/main/0283-move-zeroes/) | Easy |
 | [2295-replace-elements-in-an-array](https://github.com/dhinakaranpalanivel86-ui/PYTHON/tree/main/2295-replace-elements-in-an-array/) | Medium |
 ## Hash Table
 | Problem Name | Difficulty |
@@ -32,6 +33,7 @@
 ## Two Pointers
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0283-move-zeroes](https://github.com/dhinakaranpalanivel86-ui/PYTHON/tree/main/0283-move-zeroes/) | Easy |
 | [0344-reverse-string](https://github.com/dhinakaranpalanivel86-ui/PYTHON/tree/main/0344-reverse-string/) | Easy |
 ## Math
 | Problem Name | Difficulty |
